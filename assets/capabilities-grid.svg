@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" fill="none" role="img" aria-label="Core Engineering Capabilities">
+  <rect x="1" y="1" width="382" height="234" rx="14" fill="#0D1322" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="409" y="1" width="382" height="234" rx="14" fill="#0D1322" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="817" y="1" width="382" height="234" rx="14" fill="#0D1322" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Colored Accents -->
+  <rect x="24" y="18" width="42" height="4" rx="2" fill="#2DD4BF"/>
+  <rect x="432" y="18" width="42" height="4" rx="2" fill="#38BDF8"/>
+  <rect x="840" y="18" width="42" height="4" rx="2" fill="#818CF8"/>
+
+  <!-- Card 1: ML & Data Preparation -->
+  <text x="24" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF" letter-spacing="1.2">01 / MACHINE LEARNING &amp; DATA PREP</text>
+  <text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F8FAFC">AI Data &amp; Feature Engineering</text>
+  <text x="24" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Partitioned analytical pipelines, schema</text>
+  <text x="24" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">harmonization, 30/90/180-day temporal</text>
+  <text x="24" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">features, leakage guards, and tree-based</text>
+  <text x="24" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">modeling with SHAP interpretability.</text>
+  <line x1="24" y1="186" x2="358" y2="186" stroke="#1E293B" stroke-width="1"/>
+  <text x="24" y="210" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#99F6E4">DuckDB · Polars · LightGBM · XGBoost · SHAP</text>
+
+  <!-- Card 2: Full-Stack Web Architecture -->
+  <text x="432" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">02 / FULL-STACK WEB SYSTEMS</text>
+  <text x="432" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F8FAFC">APIs, Dashboards &amp; Databases</text>
+  <text x="432" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Multi-role enterprise platforms, RESTful</text>
+  <text x="432" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">services, normalized relational &amp; NoSQL</text>
+  <text x="432" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">schemas, JWT auth, and real-time events</text>
+  <text x="432" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">designed for production maintainability.</text>
+  <line x1="432" y1="186" x2="766" y2="186" stroke="#1E293B" stroke-width="1"/>
+  <text x="432" y="210" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#BAE6FD">Laravel · Node.js · React · PostgreSQL · MongoDB</text>
+
+  <!-- Card 3: Mobile & Quality Engineering -->
+  <text x="840" y="48" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.2">03 / MOBILE &amp; RELIABILITY</text>
+  <text x="840" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F8FAFC">Mobile Clients &amp; QA Automation</text>
+  <text x="840" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Cross-platform mobile apps with clean</text>
+  <text x="840" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">UI state, paired with automated test</text>
+  <text x="840" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">suites, QA reconciliation reports, and</text>
+  <text x="840" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">config-driven cloud &amp; offline execution.</text>
+  <line x1="840" y1="186" x2="1174" y2="186" stroke="#1E293B" stroke-width="1"/>
+  <text x="840" y="210" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#C7D2FE">React Native · Expo · unittest · SageMaker · Git</text>
+</svg>

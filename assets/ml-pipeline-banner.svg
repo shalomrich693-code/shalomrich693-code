@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" fill="none" role="img" aria-label="AI and ML Longitudinal Data Preparation Pipeline Architecture">
+  <defs>
+    <linearGradient id="mlBg" x1="0" y1="0" x2="1200" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="294" rx="16" fill="url(#mlBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Header -->
+  <text x="28" y="34" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#2DD4BF" letter-spacing="1.5">FEATURED AI / ML &amp; DATA ENGINEERING ARCHITECTURE (PRIVATE PRODUCTION WORK)</text>
+  <rect x="962" y="17" width="210" height="24" rx="12" fill="#0F292E" stroke="#115E59" stroke-width="1"/>
+  <text x="982" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#99F6E4">Offline-First &amp; SageMaker</text>
+
+  <text x="28" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Longitudinal Claims Data Preparation &amp; Risk-Modeling Pipeline</text>
+  <line x1="28" y1="78" x2="1172" y2="78" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- 4 Pipeline Stage Boxes -->
+  <!-- Stage 1 -->
+  <rect x="28" y="96" width="260" height="128" rx="12" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="44" y="120" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8">STAGE 01 · INGEST &amp; QA</text>
+  <text x="44" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Text-Safe Parquet Lake</text>
+  <text x="44" y="166" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Strict all-text ID ingest, schema</text>
+  <text x="44" y="183" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">crosswalks &amp; year partitioning.</text>
+  <text x="44" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#7DD3FC">Python · DuckDB · PyArrow</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M294 160 H314" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="314,155 322,160 314,165" fill="#38BDF8"/>
+
+  <!-- Stage 2 -->
+  <rect x="326" y="96" width="260" height="128" rx="12" fill="#0F172A" stroke="#115E59" stroke-width="1.2"/>
+  <text x="342" y="120" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#2DD4BF">STAGE 02 · FEATURE PREP</text>
+  <text x="342" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">30 / 90 / 180d Windows</text>
+  <text x="342" y="166" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Lookback timelines, enrollment</text>
+  <text x="342" y="183" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">observability &amp; leakage control.</text>
+  <text x="342" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#5EEAD4">Polars · DuckDB SQL · JSON</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M592 160 H612" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="612,155 620,160 612,165" fill="#2DD4BF"/>
+
+  <!-- Stage 3 -->
+  <rect x="624" y="96" width="260" height="128" rx="12" fill="#0F172A" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="640" y="120" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#818CF8">STAGE 03 · MODEL &amp; EXPLAIN</text>
+  <text x="640" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Tabular ML &amp; Attribution</text>
+  <text x="640" y="166" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Gradient-boosted classifiers,</text>
+  <text x="640" y="183" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">calibration &amp; SHAP feature rank.</text>
+  <text x="640" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#A5B4FC">LightGBM · XGBoost · sklearn · SHAP</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M890 160 H910" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="910,155 918,160 910,165" fill="#818CF8"/>
+
+  <!-- Stage 4 -->
+  <rect x="922" y="96" width="250" height="128" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <text x="938" y="120" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#FBBF24">STAGE 04 · VALIDATION &amp; OPS</text>
+  <text x="938" y="144" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9">Reproducible QA Gates</text>
+  <text x="938" y="166" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Unit tests, benchmark checks,</text>
+  <text x="938" y="183" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">exception logs &amp; checksums.</text>
+  <text x="938" y="206" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#FDE68A">SageMaker · PyCaret · MLflow</text>
+
+  <!-- Bottom Highlight Strip -->
+  <line x1="28" y1="242" x2="1172" y2="242" stroke="#1E293B" stroke-width="1"/>
+  <text x="28" y="268" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">Key Outcomes:</text>
+  <text x="134" y="268" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Zero post-index leakage  ·  Explicit missing vs. zero observability  ·  8 GB out-of-core execution  ·  C4 &amp; DFD architecture docs</text>
+</svg>
