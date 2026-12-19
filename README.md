@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://portfolio-zeta-teal-99.vercel.app">
-  <img src="./assets/hero-banner.svg" alt="Shalom Solomon — Full-Stack Engineer, Mobile App Developer, and ML Data Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Shalom Solomon — ML & Data Engineer, Full-Stack Engineer, and Mobile App Developer" width="100%" />
 </a>
 
 <br />
@@ -31,11 +31,11 @@
 
 ## About Me
 
-Software Engineering graduate (**B.Sc. Software Engineering, Debre Markos University**) working across three specialized disciplines: **Full-Stack Engineering**, **Mobile App Development**, and **ML & Data Engineering**.
+Software Engineering graduate (**B.Sc. Software Engineering, Debre Markos University**) working across three specialized disciplines: **ML & Data Engineering**, **Full-Stack Engineering**, and **Mobile App Development**.
 
+- **ML & Data Engineer:** Engineering reproducible, config-driven longitudinal data preparation pipelines (**Python 3.13, DuckDB, Polars, PyArrow, Parquet, pandas, NumPy**), leak-free `30 / 90 / 180`-day temporal features, QA reconciliation checks, and explainable tabular ML workflows (**scikit-learn, LightGBM, XGBoost, SHAP, PyCaret, AWS SageMaker**).
 - **Full-Stack Engineer:** Designing secure REST APIs, relational & NoSQL schemas, authentication workflows, and responsive web platforms (**Laravel, Node.js, Express.js, React, PostgreSQL, MongoDB, MySQL**).
 - **Mobile App Developer:** Building cross-platform mobile applications with clean state management, live backend integration, and smooth user journeys (**React Native, Expo, JavaScript ES6+**).
-- **ML & Data Engineer:** Engineering reproducible, config-driven longitudinal data preparation pipelines (**Python 3.13, DuckDB, Polars, PyArrow, Parquet, pandas, NumPy**), leak-free `30 / 90 / 180`-day temporal features, QA reconciliation checks, and explainable tabular ML workflows (**scikit-learn, LightGBM, XGBoost, SHAP, PyCaret, AWS SageMaker**).
 
 <br />
 
@@ -133,6 +133,27 @@ Software Engineering graduate (**B.Sc. Software Engineering, Debre Markos Univer
 <summary><strong>View Searchable Tech &amp; ML Badges by Role</strong></summary>
 <br />
 
+### ML &amp; Data Engineering
+<p>
+  <img src="https://img.shields.io/badge/Python_3.13-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python 3.13" />
+  <img src="https://img.shields.io/badge/DuckDB-0F172A?style=flat-square&logo=duckdb&logoColor=FFF000" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/Polars-0F172A?style=flat-square&logo=polars&logoColor=CD792C" alt="Polars" />
+  <img src="https://img.shields.io/badge/Apache_Parquet-0F172A?style=flat-square&logo=apacheparquet&logoColor=50ABF1" alt="Apache Parquet" />
+  <img src="https://img.shields.io/badge/PyArrow-0F172A?style=flat-square&logo=apache&logoColor=38BDF8" alt="PyArrow" />
+  <img src="https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=818CF8" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="SQL" />
+  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/LightGBM-0F172A?style=flat-square&logo=lightning&logoColor=2DD4BF" alt="LightGBM" />
+  <img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/SHAP_Explainability-0F172A?style=flat-square&logo=plotly&logoColor=A5B4FC" alt="SHAP Explainability" />
+  <img src="https://img.shields.io/badge/PyCaret-0F172A?style=flat-square&logo=python&logoColor=2DD4BF" alt="PyCaret" />
+  <img src="https://img.shields.io/badge/AWS_SageMaker-0F172A?style=flat-square&logo=icloud&logoColor=FF9900" alt="AWS SageMaker" />
+  <img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logo=mlflow&logoColor=0194E2" alt="MLflow" />
+  <img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
+</p>
+
 ### Full-Stack Engineering
 <p>
   <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -154,27 +175,6 @@ Software Engineering graduate (**B.Sc. Software Engineering, Debre Markos Univer
   <img src="https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=FFFFFF" alt="Expo" />
   <img src="https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=postman&logoColor=FF6C37" alt="REST APIs" />
   <img src="https://img.shields.io/badge/JWT_Auth-0F172A?style=flat-square&logo=jsonwebtokens&logoColor=D63AFF" alt="JWT Auth" />
-</p>
-
-### ML &amp; Data Engineering
-<p>
-  <img src="https://img.shields.io/badge/Python_3.13-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python 3.13" />
-  <img src="https://img.shields.io/badge/DuckDB-0F172A?style=flat-square&logo=duckdb&logoColor=FFF000" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/Polars-0F172A?style=flat-square&logo=polars&logoColor=CD792C" alt="Polars" />
-  <img src="https://img.shields.io/badge/Apache_Parquet-0F172A?style=flat-square&logo=apacheparquet&logoColor=50ABF1" alt="Apache Parquet" />
-  <img src="https://img.shields.io/badge/PyArrow-0F172A?style=flat-square&logo=apache&logoColor=38BDF8" alt="PyArrow" />
-  <img src="https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=818CF8" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="SQL" />
-  <img src="https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/LightGBM-0F172A?style=flat-square&logo=lightning&logoColor=2DD4BF" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/SHAP_Explainability-0F172A?style=flat-square&logo=plotly&logoColor=A5B4FC" alt="SHAP Explainability" />
-  <img src="https://img.shields.io/badge/PyCaret-0F172A?style=flat-square&logo=python&logoColor=2DD4BF" alt="PyCaret" />
-  <img src="https://img.shields.io/badge/AWS_SageMaker-0F172A?style=flat-square&logo=icloud&logoColor=FF9900" alt="AWS SageMaker" />
-  <img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logo=mlflow&logoColor=0194E2" alt="MLflow" />
-  <img src="https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 </p>
 
 ### Architecture, QA &amp; DevOps
@@ -204,7 +204,7 @@ Software Engineering graduate (**B.Sc. Software Engineering, Debre Markos Univer
     </td>
     <td width="42%" valign="top">
       <p><strong>Let's Work Together</strong></p>
-      <p>Open to <strong>Full-Stack Engineering</strong>, <strong>Mobile App Development</strong>, and <strong>ML &amp; Data Engineering</strong> roles (Remote &amp; Relocation).</p>
+      <p>Open to <strong>ML &amp; Data Engineering</strong>, <strong>Full-Stack Engineering</strong>, and <strong>Mobile App Development</strong> roles (Remote &amp; Relocation).</p>
       <p>
         <a href="https://portfolio-zeta-teal-99.vercel.app">
           <img src="https://img.shields.io/badge/Visit_Live_Portfolio-2DD4BF?style=for-the-badge&logo=vercel&logoColor=090D16" alt="Visit Live Portfolio" />
